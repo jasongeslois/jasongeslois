@@ -7,10 +7,14 @@ Data scientist, epidemiologist, and builder creating R packages, interactive Shi
 ![Profile Views](https://komarev.com/ghpvc/?username=jasongeslois&style=flat-square&color=1f6391)
 
 <a href="https://github.com/jasongeslois/github-stats">
-<img src="https://github.com/jasongeslois/github-stats/blob/generated/overview.svg#gh-dark-mode-only" alt="GitHub overview statistics" />
-<img src="https://github.com/jasongeslois/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="Languages used" />
-<img src="https://github.com/jasongeslois/github-stats/blob/generated/overview.svg#gh-light-mode-only" alt="GitHub overview statistics" />
-<img src="https://github.com/jasongeslois/github-stats/blob/generated/languages.svg#gh-light-mode-only" alt="Languages used" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jasongeslois/github-stats/raw/generated/overview.svg#gh-dark-mode-only" />
+  <img src="https://github.com/jasongeslois/github-stats/raw/generated/overview.svg" alt="GitHub overview statistics" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jasongeslois/github-stats/raw/generated/languages.svg#gh-dark-mode-only" />
+  <img src="https://github.com/jasongeslois/github-stats/raw/generated/languages.svg" alt="Languages used" />
+</picture>
 </a>
 
 ### Featured Public Project
